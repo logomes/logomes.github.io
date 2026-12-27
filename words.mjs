@@ -1,0 +1,36 @@
+// What the page says, in each language. The studio's paragraph is its owner's own words.
+export const WORDS = {
+  "pt-BR": {
+    dir: "", own: "Português",
+    title: "LuksRage, jogos para celular", about: "A LuksRage faz jogos para celular no Brasil. O primeiro é o 1945 World, em breve para iPhone.",
+    line: "Jogos de celular feitos por quem joga desde a infância.",
+    touch: "Encoste o polegar na digital.", lit: "É assim que uma paixão passa adiante.", fire: "Acender a digital",
+    game: ["Um jogo de tiro vertical, jogado com um polegar. São 24 aviões, mais de 900 etapas e chefes que tomam a tela.", "Sem energia, sem espera para jogar e sem sorteio."],
+    soon: "Em breve para iPhone", menu: "A tela de início do 1945 World, com um avião sobre o mar ao pôr do sol", boss: "Uma partida: a luta contra o Encouraçado, que ocupa o mar de ponta a ponta", takeoff: "O avião pronto para decolar do convés de um porta-aviões",
+    privacy: ["Privacidade do jogo", "privacidade/"], support: ["Ajuda com o jogo", "suporte/"],
+    studio: "A LuksRage nasceu de um gamer sonhador, que ama os jogos desde a infância.", idea: "Dessa paixão veio a ideia: criar jogos para celular em que o público desenvolva essa mesma paixão.",
+    talk: "Fale com a gente", write: "Uma dúvida, uma ideia ou um problema num jogo: escreva em português, inglês ou espanhol.", made: "Feito no Brasil.",
+  },
+  en: {
+    dir: "en/", own: "English",
+    title: "LuksRage, mobile games", about: "LuksRage makes mobile games in Brazil. The first is 1945 World, coming soon to iPhone.",
+    line: "Mobile games by someone who has played since childhood.",
+    touch: "Put your thumb on the print.", lit: "That is how a passion gets passed on.", fire: "Set the thumbprint on fire",
+    game: ["A vertical shooter you play with one thumb. It has 24 planes, more than 900 stages and bosses that fill the screen.", "No energy, no waiting to play and no loot boxes."],
+    soon: "Coming soon to iPhone", menu: "The start screen of 1945 World, with a plane over the sea at sunset", boss: "In play: the fight against the Battleship, as long as the screen", takeoff: "The plane ready to take off from an aircraft carrier's deck",
+    privacy: ["The game's privacy", "en/privacy/"], support: ["Help with the game", "en/support/"],
+    studio: "LuksRage was born of a gamer and a dreamer, in love with games since childhood.", idea: "From that passion came the idea: to make mobile games where players grow the very same passion.",
+    talk: "Talk to us", write: "A question, an idea or a problem in a game: write in Portuguese, English or Spanish.", made: "Made in Brazil.",
+  },
+  es: {
+    dir: "es/", own: "Español",
+    title: "LuksRage, juegos para celular", about: "LuksRage hace juegos para celular en Brasil. El primero es 1945 World, muy pronto para iPhone.",
+    line: "Juegos para celular hechos por alguien que juega desde la infancia.",
+    touch: "Pon el pulgar en la huella.", lit: "Así es como se contagia una pasión.", fire: "Encender la huella",
+    game: ["Un juego de disparos vertical que se juega con un pulgar. Tiene 24 aviones, más de 900 etapas y jefes que ocupan la pantalla.", "Sin energía, sin esperas para jugar y sin sorteos."],
+    soon: "Muy pronto para iPhone", menu: "La pantalla de inicio de 1945 World, con un avión sobre el mar al atardecer", boss: "Una partida: el combate contra el Acorazado, tan largo como la pantalla", takeoff: "El avión listo para despegar de la cubierta de un portaaviones",
+    privacy: ["Privacidad del juego", "es/privacidad/"], support: ["Ayuda con el juego", "es/soporte/"],
+    studio: "LuksRage nació de un gamer soñador, que ama los juegos desde la infancia.", idea: "De esa pasión vino la idea: crear juegos para celular en los que el público desarrolle esa misma pasión.",
+    talk: "Escríbenos", write: "Una duda, una idea o un problema en un juego: escribe en portugués, inglés o español.", made: "Hecho en Brasil.",
+  },
+};

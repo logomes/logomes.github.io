@@ -1,0 +1,74 @@
+/* Three grounds, one after the other: the studio's night, the game's burning sunset, and the fire. */
+@font-face{font-family:Oswald;font-weight:300;font-display:swap;src:url(/font/oswald-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:600;font-display:swap;src:url(/font/oswald-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--night:#1b0f11;--ember:#63281f;--fire:#ff6a1c;--gold:#ffb21e;--ash:#fbeee6;--deep:#070a12;--edge:max(22px,calc(50vw - 560px))}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--ash);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+p,h1,h2{margin:0}
+a{color:inherit}
+a:focus-visible,#fire:focus-visible+.thumb{outline:3px solid var(--gold);outline-offset:4px}
+
+/* The studio's mark as it is drawn: the print, and the name centred under it, as wide as the logo has it */
+header{--print:min(56svh,calc((100vw - 48px)/.938));position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;min-height:100svh;padding:calc(8px + env(safe-area-inset-top)) var(--edge) 30px;overflow:hidden;text-align:center}
+header::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse 95% 62% at 50% 42%,#8a2f17 0%,#4c1b15 46%,#1b0f1100 100%);opacity:.16;transition:opacity 1.5s ease-out}
+nav{display:flex;gap:20px}
+nav a{display:flex;align-items:center;min-height:44px;font-size:16px;color:#d9bcb0;text-decoration:none}
+nav a[aria-current]{color:var(--ash);text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px;text-underline-offset:7px}
+#fire{position:absolute;opacity:0;pointer-events:none}
+.thumb{margin:auto 0 calc(var(--print)*.02);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.print{display:block;height:var(--print);overflow:visible}
+.ember{color:var(--ember)}
+.ember>g:first-child{color:var(--fire);animation:breathe 3.4s ease-in-out infinite}
+.flame>g{opacity:0;transition:opacity .5s ease-out;transition-delay:calc((8 - var(--i))*30ms)}
+@keyframes breathe{50%{opacity:.45}}
+.say{margin-bottom:auto}
+.name{display:block;width:calc(var(--print)*.938);height:auto;margin:0 auto}
+.line{margin-top:22px;font:300 27px/1.28 Oswald,"Arial Narrow",sans-serif;text-wrap:balance}
+.touch{display:grid;margin-top:12px;color:#f0a988}
+.touch span{grid-area:1/1;transition:opacity .6s}
+.hot{opacity:0}
+#fire:checked~.thumb .flame>g{opacity:1;transition-delay:calc(var(--i)*120ms)}
+#fire:checked~.say .cold{opacity:0}
+#fire:checked~.say .hot{opacity:1;transition-delay:1s;color:var(--gold)}
+header:has(#fire:checked)::before{opacity:1}
+
+h2{font:600 44px/1.1 Oswald,"Arial Narrow",sans-serif}
+/* The game's own start screen, painted wider: the text in its sky, the fleet on the horizon, the screens over the water */
+.game{--shot:max(100vw,430px);padding:64px 0 60px;color:#fff;background:linear-gradient(transparent calc(100% - 260px),var(--deep)),linear-gradient(rgba(20,10,20,.5),rgba(20,10,20,.42) 380px,transparent 520px),url(/img/battle-tall.webp) 50% 0/var(--shot) auto no-repeat var(--deep)}
+.tell{min-height:calc(var(--shot)*1.43 - 64px);padding:0 var(--edge)}
+.game p{margin-top:16px;max-width:32em}
+.game .soon{font:600 24px/1.3 Oswald,"Arial Narrow",sans-serif;color:var(--gold)}
+.game .ways{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:6px;font-size:17px}
+.ways a{display:flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.screens{display:grid;grid-auto-flow:column;grid-auto-columns:min(60vw,250px);gap:14px;padding:3px var(--edge);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--edge);scrollbar-width:none}
+.screens img{width:100%;height:auto;border-radius:20px;box-shadow:0 0 0 2px #e8a35c66;scroll-snap-align:start}
+
+.studio{padding:76px var(--edge) 80px;background:linear-gradient(170deg,var(--gold),var(--fire) 58%);color:#2a0d08;font:300 34px/1.3 Oswald,"Arial Narrow",sans-serif}
+.studio p{max-width:25em;text-wrap:pretty}
+.studio p+p{margin-top:26px;font-weight:600}
+.talk{padding:70px var(--edge) 56px}
+.talk p{margin-top:14px;max-width:34em}
+.mail{display:inline-flex;align-items:center;min-height:52px;margin-top:10px;font:600 26px/1.2 Oswald,"Arial Narrow",sans-serif;color:var(--gold);text-decoration-thickness:2px;text-underline-offset:7px}
+footer{padding:20px var(--edge) calc(34px + env(safe-area-inset-bottom));font-size:16px;color:#c9aca1}
+
+@media(min-width:860px){
+nav{align-self:flex-end}
+.line{font-size:36px;margin-top:28px}
+.touch{font-size:20px;margin-top:14px}
+h2{font-size:64px}
+.game p{font-size:20px}
+.studio{padding-block:130px;font-size:56px;line-height:1.24}
+.studio p{max-width:20em}
+.studio p+p{margin-top:38px}
+.talk{padding-block:104px 64px}
+.talk p{font-size:20px}
+.mail{font-size:38px;margin-top:22px}
+}
+@media(min-width:700px){
+.game{--shot:max(100vw,1856px);padding:104px 0 90px;background-image:linear-gradient(transparent calc(100% - 320px),var(--deep)),linear-gradient(90deg,rgba(20,10,20,.66),rgba(20,10,20,.4) 32%,transparent 52%),url(/img/battle-wide.webp)}
+.tell{min-height:calc(var(--shot)*.41 - 104px)}
+.tell>*{max-width:520px}
+.screens{grid-auto-columns:minmax(0,300px);justify-content:space-between;gap:28px;overflow:visible}
+}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}}
